@@ -1,0 +1,3 @@
+[console_scripts]
+arm_flow_controller = particle_arm_control.arm_flow_controller:main
+flow_publisher = particle_arm_control.flow_publisher:main

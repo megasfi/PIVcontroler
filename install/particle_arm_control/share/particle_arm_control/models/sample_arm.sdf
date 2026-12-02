@@ -1,0 +1,96 @@
+<?xml version="1.0" ?>
+<sdf version="1.8">
+  <model name="sample_arm">
+    <pose>0 0 0 0 0 0</pose>
+    
+    <link name="base_link">
+      <collision name="base_col">
+        <geometry><cylinder><radius>0.2</radius><length>0.1</length></cylinder></geometry>
+      </collision>
+      <visual name="base_vis">
+        <geometry><cylinder><radius>0.2</radius><length>0.1</length></cylinder></geometry>
+      </visual>
+    </link>
+
+    <link name="link1">
+      <pose>0 0 0.3 0 0 0</pose>
+      <collision name="l1_col">
+        <geometry><box><size>0.1 0.1 0.4</size></box></geometry>
+      </collision>
+      <visual name="l1_vis">
+        <geometry><box><size>0.1 0.1 0.4</size></box></geometry>
+      </visual>
+    </link>
+    
+    <joint name="joint1" type="revolute">
+      <parent>base_link</parent>
+      <child>link1</child>
+      <axis>
+        <xyz>0 0 1</xyz>
+        <limit><lower>-1.57</lower><upper>1.57</upper></limit>
+      </axis>
+    </joint>
+
+    <link name="link2">
+      <pose>0 0 0.7 0 0 0</pose>
+      <collision name="l2_col">
+        <geometry><box><size>0.1 0.1 0.4</size></box></geometry>
+      </collision>
+      <visual name="l2_vis">
+        <geometry><box><size>0.1 0.1 0.4</size></box></geometry>
+      </visual>
+
+      <sensor name="camera" type="camera">
+        <pose>0 0.1 0.2 0 0 1.57</pose>
+        <camera>
+          <horizontal_fov>1.05</horizontal_fov>
+          <image>
+            <width>1280</width>
+            <height>720</height>
+          </image>
+          <clip><near>0.1</near><far>100</far></clip>
+        </camera>
+        <always_on>1</always_on>
+        <update_rate>6.0</update_rate>
+        <topic>camera/image_raw</topic>
+      </sensor>
+    </link>
+    
+    <joint name="joint2" type="revolute">
+      <parent>link1</parent>
+      <child>link2</child>
+      <axis>
+        <xyz>1 0 0</xyz>
+        <limit><lower>-1.57</lower><upper>1.57</upper></limit>
+      </axis>
+    </joint>
+
+    <ros2_control name="GazeboSimSystem" type="system">
+      <hardware>
+        <plugin>gz_ros2_control/GazeboSimSystem</plugin>
+      </hardware>
+      
+      <joint name="joint1">
+        <command_interface name="position">
+          <param name="min">-1.57</param>
+          <param name="max">1.57</param>
+        </command_interface>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+      
+      <joint name="joint2">
+        <command_interface name="position">
+          <param name="min">-1.57</param>
+          <param name="max">1.57</param>
+        </command_interface>
+        <state_interface name="position"/>
+        <state_interface name="velocity"/>
+      </joint>
+    </ros2_control>
+
+    <plugin filename="gz_ros2_control-system" name="gz_ros2_control::GazeboSimROS2ControlPlugin">
+      <parameters>/home/rsakai/ros2_ws/install/particle_arm_control/share/particle_arm_control/config/ros2_controllers.yaml</parameters>
+    </plugin>
+  </model>
+</sdf>

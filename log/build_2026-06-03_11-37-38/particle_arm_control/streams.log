@@ -1,0 +1,45 @@
+[0.863s] Invoking command in '/home/rsakai/ros2_ws/src/particle_arm_control': PYTHONPATH=/home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/particle_arm_control build --build-base /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build install --record /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/install.log --single-version-externally-managed install_data
+[1.025s] running egg_info
+[1.025s] creating build/particle_arm_control/particle_arm_control.egg-info
+[1.041s] writing build/particle_arm_control/particle_arm_control.egg-info/PKG-INFO
+[1.041s] writing dependency_links to build/particle_arm_control/particle_arm_control.egg-info/dependency_links.txt
+[1.042s] writing entry points to build/particle_arm_control/particle_arm_control.egg-info/entry_points.txt
+[1.042s] writing requirements to build/particle_arm_control/particle_arm_control.egg-info/requires.txt
+[1.042s] writing top-level names to build/particle_arm_control/particle_arm_control.egg-info/top_level.txt
+[1.042s] writing manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+[1.065s] reading manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+[1.066s] writing manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+[1.066s] running build
+[1.066s] running build_py
+[1.066s] creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build
+[1.066s] creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib
+[1.067s] creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+[1.067s] copying particle_arm_control/__init__.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+[1.067s] copying particle_arm_control/flow_publisher.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+[1.067s] copying particle_arm_control/arm_flow_controller.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+[1.067s] running install
+[1.071s] running install_lib
+[1.082s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+[1.083s] copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/__init__.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+[1.083s] copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/flow_publisher.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+[1.083s] copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/arm_flow_controller.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+[1.084s] byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/__init__.py to __init__.cpython-312.pyc
+[1.085s] byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/flow_publisher.py to flow_publisher.cpython-312.pyc
+[1.087s] byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/arm_flow_controller.py to arm_flow_controller.cpython-312.pyc
+[1.087s] running install_data
+[1.088s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index
+[1.088s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index
+[1.088s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index/packages
+[1.088s] copying resource/particle_arm_control -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index/packages
+[1.088s] copying package.xml -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control
+[1.088s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/worlds
+[1.089s] copying worlds/rain_world.sdf -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/worlds
+[1.090s] creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/models
+[1.090s] copying models/sample_arm.sdf -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/models
+[1.090s] running install_egg_info
+[1.106s] Copying build/particle_arm_control/particle_arm_control.egg-info to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control-0.0.0-py3.12.egg-info
+[1.107s] running install_scripts
+[1.199s] Installing arm_flow_controller script to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/particle_arm_control
+[1.199s] Installing flow_publisher script to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/particle_arm_control
+[1.199s] writing list of installed files to '/home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/install.log'
+[1.214s] Invoked command in '/home/rsakai/ros2_ws/src/particle_arm_control' returned '0': PYTHONPATH=/home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base build/particle_arm_control build --build-base /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build install --record /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/install.log --single-version-externally-managed install_data

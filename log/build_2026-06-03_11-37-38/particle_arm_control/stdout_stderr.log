@@ -1,0 +1,43 @@
+running egg_info
+creating build/particle_arm_control/particle_arm_control.egg-info
+writing build/particle_arm_control/particle_arm_control.egg-info/PKG-INFO
+writing dependency_links to build/particle_arm_control/particle_arm_control.egg-info/dependency_links.txt
+writing entry points to build/particle_arm_control/particle_arm_control.egg-info/entry_points.txt
+writing requirements to build/particle_arm_control/particle_arm_control.egg-info/requires.txt
+writing top-level names to build/particle_arm_control/particle_arm_control.egg-info/top_level.txt
+writing manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+reading manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+writing manifest file 'build/particle_arm_control/particle_arm_control.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build
+creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib
+creating /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+copying particle_arm_control/__init__.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+copying particle_arm_control/flow_publisher.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+copying particle_arm_control/arm_flow_controller.py -> /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control
+running install
+running install_lib
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/__init__.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/flow_publisher.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+copying /home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/build/lib/particle_arm_control/arm_flow_controller.py -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control
+byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/flow_publisher.py to flow_publisher.cpython-312.pyc
+byte-compiling /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control/arm_flow_controller.py to arm_flow_controller.cpython-312.pyc
+running install_data
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index/packages
+copying resource/particle_arm_control -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/ament_index/resource_index/packages
+copying package.xml -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/worlds
+copying worlds/rain_world.sdf -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/worlds
+creating /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/models
+copying models/sample_arm.sdf -> /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/share/particle_arm_control/models
+running install_egg_info
+Copying build/particle_arm_control/particle_arm_control.egg-info to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/python3.12/site-packages/particle_arm_control-0.0.0-py3.12.egg-info
+running install_scripts
+Installing arm_flow_controller script to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/particle_arm_control
+Installing flow_publisher script to /home/rsakai/ros2_ws/src/particle_arm_control/install/particle_arm_control/lib/particle_arm_control
+writing list of installed files to '/home/rsakai/ros2_ws/src/particle_arm_control/build/particle_arm_control/install.log'
